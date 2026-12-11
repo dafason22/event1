@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sherehe Yetu Events | Harusi, Send-off, Kitchen Party Dar es Salaam</title>
+<meta name="description" content="Tunapanga na kusimamia harusi, send-off, kitchen party, birthday na sherehe za kampuni Dar es Salaam.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#F5EFE3;
+  --cream-2:#EBE2D0;
+  --ink:#1D1B18;
+  --orange:#C25A1E;
+  --orange-d:#9E4614;
+  --muted:#5E574C;
+  --serif:'Fraunces',Georgia,serif;
+  --sans:'DM Sans',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;font-size:17px}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--serif);line-height:1.12;font-weight:700}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:14px}
+.photo{background:var(--cream-2);overflow:hidden;border-radius:18px}
+.btn{display:inline-block;background:var(--orange);color:#fff;text-decoration:none;font-weight:700;padding:14px 28px;border:0;border-radius:50px;font-size:1rem;font-family:inherit;cursor:pointer}
+.btn:hover{background:var(--orange-d)}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--cream)}
+
+/* header */
+header{border-bottom:1px solid rgba(29,27,24,.15)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0;gap:16px}
+.logo{font-family:var(--serif);font-weight:700;font-size:1.35rem;text-decoration:none}
+.nav ul{display:flex;gap:26px;list-style:none;margin-left:20px}
+.nav ul a{text-decoration:none;font-weight:500}
+.nav ul a:hover{color:var(--orange)}
+.lang{background:none;border:2px solid var(--ink);padding:6px 16px;font:inherit;font-weight:700;border-radius:50px;cursor:pointer;margin-left:auto}
+.lang:hover{background:var(--ink);color:var(--cream)}
+.menu-btn{display:none;background:none;border:2px solid var(--ink);padding:6px 16px;font:inherit;font-weight:700;border-radius:50px}
+
+/* hero */
+.hero{padding:56px 0 72px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.4rem,6vw,4.1rem);margin-bottom:20px}
+.hero p{max-width:30em;color:var(--muted);margin-bottom:28px;font-size:1.1rem}
+.hero .actions{display:flex;gap:14px;flex-wrap:wrap}
+.hero-photo{aspect-ratio:4/5;border-radius:18px;box-shadow:14px 14px 0 var(--orange)}
+
+.host-sec{background:var(--cream-2)}
+.host{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.host-photo{aspect-ratio:4/5;border-radius:18px}
+.host .sig{margin:6px 0 26px;padding-left:14px;border-left:4px solid var(--orange)}
+.host .sig b{font-family:var(--serif);font-size:1.3rem}
+/* strip */
+.strip{background:var(--ink);color:var(--cream);padding:26px 0}
+.strip .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.strip b{font-family:var(--serif);font-size:1.6rem;color:#F0A66E;margin-right:8px}
+
+section{padding:80px 0}
+.lead{max-width:36em;color:var(--muted);margin-bottom:44px}
+
+/* services: alternating rows */
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;margin-bottom:56px}
+.svc:nth-child(even) .photo{order:2}
+.svc .photo{aspect-ratio:4/3;border-radius:18px}
+.svc h3{font-size:1.8rem;margin-bottom:10px}
+.svc p{color:var(--muted);margin-bottom:12px}
+.svc ul{list-style:none;font-size:.98rem}
+.svc li{padding:6px 0;border-top:1px solid rgba(29,27,24,.15)}
+
+/* gallery */
+.gallery-bg{background:var(--cream-2)}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:190px;gap:12px}
+.gal .photo{border-radius:18px}
+.gal .a{grid-column:span 2;grid-row:span 2}
+.gal .b{grid-row:span 2}
+.gal .c{grid-column:span 2}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;counter-reset:s}
+.step{border-top:3px solid var(--ink);padding-top:16px;counter-increment:s}
+.step::before{content:counter(s);font-family:var(--serif);font-size:2.4rem;color:var(--orange);display:block;line-height:1;margin-bottom:8px}
+.step h3{font-size:1.2rem;margin-bottom:6px;font-family:var(--sans)}
+.step p{color:var(--muted);font-size:.97rem}
+
+/* packages */
+.pk-bg{background:var(--ink);color:var(--cream)}
+.pk-bg .lead{color:#CFC6B4}
+.pk{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.pkg{border:1px solid rgba(245,239,227,.35);padding:28px;border-radius:18px}
+.pkg.main{background:var(--orange);border-color:var(--orange)}
+.pkg h3{font-size:1.5rem;margin-bottom:6px}
+.pkg .price{font-size:.95rem;margin-bottom:16px;opacity:.9}
+.pkg ul{list-style:none}
+.pkg li{padding:7px 0;border-top:1px solid rgba(245,239,227,.25);font-size:.97rem}
+
+/* testimonials */
+.quotes{display:grid;grid-template-columns:repeat(2,1fr);gap:40px}
+.q{display:flex;gap:18px}
+.q .photo{flex:0 0 76px;height:76px;border-radius:50%}
+.q p{font-family:var(--serif);font-size:1.15rem;margin-bottom:8px}
+.q span{color:var(--muted);font-size:.93rem}
+
+/* booking */
+.book{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.book .photo{aspect-ratio:4/5;border-radius:18px;margin-top:22px}
+form{display:grid;gap:16px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{font-weight:700;font-size:.93rem;display:block;margin-bottom:5px}
+input,select,textarea{width:100%;padding:12px 14px;border:1.5px solid var(--ink);background:#FBF8F1;font:inherit;border-radius:4px;color:var(--ink)}
+textarea{min-height:110px;resize:vertical}
+#msg{font-weight:700;color:var(--orange-d)}
+
+footer{background:var(--ink);color:var(--cream);padding:48px 0 28px}
+.foot{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;margin-bottom:30px}
+footer a{text-decoration:none;border-bottom:1px solid rgba(245,239,227,.4)}
+.copy{font-size:.88rem;opacity:.7;border-top:1px solid rgba(245,239,227,.2);padding-top:18px}
+
+@media(max-width:860px){
+  .menu-btn{display:block}
+  .nav ul{display:none;position:absolute;left:0;right:0;top:64px;background:var(--cream);flex-direction:column;padding:18px 22px;gap:14px;border-bottom:1px solid var(--ink);z-index:5}
+  .nav ul.open{display:flex}
+  header{position:relative}
+  .hero-grid,.svc,.book,.quotes,.host{grid-template-columns:1fr}
+  .host-photo{max-width:420px}
+  .svc:nth-child(even) .photo{order:0}
+  .hero-photo{box-shadow:8px 8px 0 var(--orange);aspect-ratio:4/4.4}
+  .gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px}
+  .gal .c{grid-column:span 2}
+  .steps{grid-template-columns:1fr 1fr}
+  .pk{grid-template-columns:1fr}
+  .row{grid-template-columns:1fr}
+  section{padding:56px 0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="logo">Sherehe Yetu Events</a>
+    <button class="lang" id="langBtn" type="button" aria-label="Change language">EN</button>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">Menyu</button>
+    <ul id="menu">
+      <li><a href="#huduma">Huduma</a></li>
+      <li><a href="#picha">Picha</a></li>
+      <li><a href="#vifurushi">Vifurushi</a></li>
+      <li><a href="#maoni">Wateja wetu</a></li>
+      <li><a href="#wasiliana">Wasiliana</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Siku yako kubwa, tunaipanga kwa moyo wote.</h1>
+      <p>Harusi, send-off, kitchen party, birthday na sherehe za kampuni. Tunashughulikia ukumbi, chakula, mapambo, MC na muziki, wewe unafurahia siku yako.</p>
+      <div class="actions">
+        <a href="#wasiliana" class="btn">Panga sherehe yako</a>
+        <a href="#picha" class="btn ghost">Ona kazi zetu</a>
+      </div>
+    </div>
+    <div class="photo hero-photo"><img src="https://images.pexels.com/photos/3818088/pexels-photo-3818088.jpeg?auto=compress&cs=tinysrgb&w=1000" referrerpolicy="no-referrer" alt="Bibi harusi na bwana harusi wakicheka siku ya harusi yao" loading="eager" onerror="this.style.display='none'"></div>
+  </div>
+</div>
+
+<div class="strip">
+  <div class="wrap">
+    <div><b>300+</b>sherehe tulizosimamia</div>
+    <div><b>8</b>miaka ya uzoefu</div>
+    <div><b>Dar es Salaam</b>na mikoa jirani</div>
+  </div>
+</div>
+
+<section class="host-sec">
+  <div class="wrap host">
+    <div class="photo host-photo"><img src="images/host.jpg" alt="Host mkuu wa Sherehe Yetu Events" loading="lazy" onerror="this.onerror=null;this.src='https://images.pexels.com/photos/30297186/pexels-photo-30297186.jpeg?auto=compress&cs=tinysrgb&w=900'"></div>
+    <div>
+      <h2>Kutana na host wetu mkuu</h2>
+      <p class="lead" style="margin-bottom:18px">Kila sherehe tunayopanga inaongozwa na yeye binafsi. Anajua ratiba, wageni na kila undani, ili wewe usiwe na wasiwasi siku yako kubwa.</p>
+      <p class="sig"><b>Zawadi Mwakyusa</b><br>Host mkuu na Mkurugenzi wa Sherehe</p>
+      <a href="#wasiliana" class="btn">Ongea naye</a>
+    </div>
+  </div>
+</section>
+
+<section id="huduma">
+  <div class="wrap">
+    <h2>Sherehe tunazopanga</h2>
+    <p class="lead">Kila sherehe ina mtindo wake. Tunakaa nawe, tunasikia unachotaka, kisha tunakipanga kulingana na bajeti yako.</p>
+
+    <div class="svc">
+      <div class="photo"><img src="https://images.pexels.com/photos/20778238/pexels-photo-20778238.jpeg?auto=compress&cs=tinysrgb&w=900" referrerpolicy="no-referrer" alt="Wanandoa wakiwa katika mapambo ya harusi" loading="lazy" onerror="this.style.display='none'"></div>
+      <div>
+        <h3>Harusi</h3>
+        <p>Kuanzia kanisani au msikitini hadi ukumbini. Tunahakikisha ratiba inakwenda vizuri na wageni wanahudumiwa.</p>
+        <ul><li>Mapambo ya ukumbi na meza ya bwana na bibi harusi</li><li>Chakula na vinywaji kwa wageni</li><li>MC, DJ na vifaa vya sauti</li><li>Usafiri wa maharusi na wapambe</li></ul>
+      </div>
+    </div>
+
+    <div class="svc">
+      <div class="photo"><img src="https://images.pexels.com/photos/34735500/pexels-photo-34735500.jpeg?auto=compress&cs=tinysrgb&w=900" referrerpolicy="no-referrer" alt="Binti akiwa amevaa vazi la send-off akizungukwa na familia" loading="lazy" onerror="this.style.display='none'"></div>
+      <div>
+        <h3>Send-off</h3>
+        <p>Siku ya kumuaga binti yenu kwa heshima na furaha. Tunapamba kwa rangi mnazochagua na kuongoza programu nzima.</p>
+        <ul><li>Mapambo na rangi za familia</li><li>Programu ya zawadi na hotuba</li><li>Chakula cha ukoo na marafiki</li><li>Picha na video</li></ul>
+      </div>
+    </div>
+
+    <div class="svc">
+      <div class="photo"><img src="https://images.pexels.com/photos/30297187/pexels-photo-30297187.jpeg?auto=compress&cs=tinysrgb&w=900" referrerpolicy="no-referrer" alt="Wanawake wakisherehekea kitchen party wakiwa wamevaa nguo za kupendeza" loading="lazy" onerror="this.style.display='none'"></div>
+      <div>
+        <h3>Kitchen party na bridal shower</h3>
+        <p>Sherehe ya kumfundisha na kumzawadia bibi harusi mtarajiwa, yenye michezo, vyakula na vicheko.</p>
+        <ul><li>Mapambo na meza ya zawadi</li><li>Michezo na burudani</li><li>Keki na vitafunwa</li></ul>
+      </div>
+    </div>
+
+    <div class="svc">
+      <div class="photo"><img src="https://images.pexels.com/photos/37341166/pexels-photo-37341166.jpeg?auto=compress&cs=tinysrgb&w=900" referrerpolicy="no-referrer" alt="Watu wakisherehekea birthday na wenzao ofisini" loading="lazy" onerror="this.style.display='none'"></div>
+      <div>
+        <h3>Birthday, graduation na sherehe za kampuni</h3>
+        <p>Sherehe ndogo au kubwa, za familia au za wafanyakazi. Tunapanga kila kitu ili usiwe na wasiwasi.</p>
+        <ul><li>Birthday za watoto na watu wazima</li><li>Graduation na party za kuhitimu</li><li>Hafla za kampuni na mikutano</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="picha" class="gallery-bg">
+  <div class="wrap">
+    <h2>Baadhi ya kazi zetu</h2>
+    <p class="lead">Picha kutoka sherehe tulizosimamia hivi karibuni.</p>
+    <div class="gal">
+      <div class="photo a"><img src="https://images.pexels.com/photos/32795354/pexels-photo-32795354.jpeg?auto=compress&cs=tinysrgb&w=1000" referrerpolicy="no-referrer" alt="Maharusi wakicheza dansi" loading="lazy" onerror="this.style.display='none'"></div>
+      <div class="photo"><img src="https://images.pexels.com/photos/37939838/pexels-photo-37939838.jpeg?auto=compress&cs=tinysrgb&w=700" referrerpolicy="no-referrer" alt="Meza ya mapambo ya harusi" loading="lazy" onerror="this.style.display='none'"></div>
+      <div class="photo b"><img src="https://images.pexels.com/photos/38036193/pexels-photo-38036193.jpeg?auto=compress&cs=tinysrgb&w=700" referrerpolicy="no-referrer" alt="Wapambe wakiwa wamevaa nguo zinazofanana" loading="lazy" onerror="this.style.display='none'"></div>
+      <div class="photo"><img src="https://images.pexels.com/photos/32895248/pexels-photo-32895248.jpeg?auto=compress&cs=tinysrgb&w=700" referrerpolicy="no-referrer" alt="Wageni wakifurahia chakula" loading="lazy" onerror="this.style.display='none'"></div>
+      <div class="photo c"><img src="https://images.pexels.com/photos/11892158/pexels-photo-11892158.jpeg?auto=compress&cs=tinysrgb&w=1000" referrerpolicy="no-referrer" alt="Ukumbi uliopambwa tayari kwa sherehe" loading="lazy" onerror="this.style.display='none'"></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Tunafanyaje kazi</h2>
+    <p class="lead">Hatua nne rahisi kutoka siku ya kwanza mnapozungumza hadi siku ya sherehe.</p>
+    <div class="steps">
+      <div class="step"><h3>Tuongee</h3><p>Tunakutana au kupiga simu kusikia mawazo yako, tarehe na bajeti.</p></div>
+      <div class="step"><h3>Tupange</h3><p>Unapata mpango na gharama kamili kabla hujalipa chochote.</p></div>
+      <div class="step"><h3>Tuandae</h3><p>Tunafuatilia ukumbi, wapishi, mapambo na MC mpaka kila kitu kiwe tayari.</p></div>
+      <div class="step"><h3>Sherehe</h3><p>Timu yetu inakuwepo siku nzima kuhakikisha kila kitu kinakwenda sawa.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="vifurushi" class="pk-bg">
+  <div class="wrap">
+    <h2>Vifurushi</h2>
+    <p class="lead">Bei zinategemea idadi ya wageni na eneo. Hizi ni mwanzo tu, tutakupa makadirio kamili.</p>
+    <div class="pk">
+      <div class="pkg">
+        <h3>Msingi</h3>
+        <div class="price">Kuanzia TSh 1,500,000</div>
+        <ul><li>Mapambo ya msingi</li><li>MC na vifaa vya sauti</li><li>Msimamizi mmoja wa sherehe</li></ul>
+      </div>
+      <div class="pkg main">
+        <h3>Kamili</h3>
+        <div class="price">Kuanzia TSh 4,500,000</div>
+        <ul><li>Mapambo kamili ya ukumbi</li><li>Chakula na vinywaji</li><li>MC, DJ na picha</li><li>Timu ya watu 6 siku ya sherehe</li></ul>
+      </div>
+      <div class="pkg">
+        <h3>Kifahari</h3>
+        <div class="price">Kuanzia TSh 9,000,000</div>
+        <ul><li>Kila kitu cha Kamili</li><li>Video na drone</li><li>Usafiri wa maharusi na wageni</li><li>Keki maalum ya ghorofa</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="maoni">
+  <div class="wrap">
+    <h2>Wateja wetu wanasemaje</h2>
+    <p class="lead">&nbsp;</p>
+    <div class="quotes">
+      <div class="q">
+        <div class="photo"><img src="https://images.pexels.com/photos/33737505/pexels-photo-33737505.jpeg?auto=compress&cs=tinysrgb&w=300" referrerpolicy="no-referrer" alt="Mteja wa harusi" loading="lazy" onerror="this.style.display='none'"></div>
+        <div><p>Siku ya harusi sikuhangaika na chochote. Kila kitu kilikuwa kwa wakati na wageni walifurahi sana.</p><span>Neema na Baraka, harusi Mikocheni</span></div>
+      </div>
+      <div class="q">
+        <div class="photo"><img src="https://images.pexels.com/photos/15234550/pexels-photo-15234550.jpeg?auto=compress&cs=tinysrgb&w=300" referrerpolicy="no-referrer" alt="Mteja wa send-off" loading="lazy" onerror="this.style.display='none'"></div>
+        <div><p>Walipamba send-off ya binti yangu kama tulivyotaka hasa. Tutawaita tena kwa harusi yake.</p><span>Mama Sia, send-off Mbezi</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="wasiliana" class="gallery-bg">
+  <div class="wrap book">
+    <div>
+      <h2>Tuambie kuhusu sherehe yako</h2>
+      <p class="lead" style="margin-bottom:0">Jaza fomu, tutakupigia ndani ya saa 24. Unaweza pia kutupigia au kutuandikia WhatsApp moja kwa moja.</p>
+      <div class="photo"><img src="https://images.pexels.com/photos/5377708/pexels-photo-5377708.jpeg?auto=compress&cs=tinysrgb&w=900" referrerpolicy="no-referrer" alt="Timu ya Sherehe Yetu Events ikiwa kazini" loading="lazy" onerror="this.style.display='none'"></div>
+    </div>
+    <form id="bookForm" novalidate>
+      <div class="row">
+        <div><label for="jina">Jina lako</label><input id="jina" name="jina" required></div>
+        <div><label for="simu">Namba ya simu</label><input id="simu" name="simu" type="tel" required></div>
+      </div>
+      <div class="row">
+        <div><label for="aina">Aina ya sherehe</label>
+          <select id="aina" name="aina"><option>Harusi</option><option>Send-off</option><option>Kitchen party</option><option>Birthday</option><option>Graduation</option><option>Sherehe ya kampuni</option><option>Nyingine</option></select></div>
+        <div><label for="tarehe">Tarehe unayotaka</label><input id="tarehe" name="tarehe" type="date"></div>
+      </div>
+      <div class="row">
+        <div><label for="wageni">Idadi ya wageni</label><input id="wageni" name="wageni" type="number" min="1"></div>
+        <div><label for="eneo">Eneo la sherehe</label><input id="eneo" name="eneo" placeholder="mfano Kinondoni"></div>
+      </div>
+      <div><label for="maelezo">Maelezo zaidi</label><textarea id="maelezo" name="maelezo"></textarea></div>
+      <button class="btn" type="submit">Tuma ombi kupitia WhatsApp</button>
+      <p id="msg" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div><div class="logo" style="font-size:1.4rem;margin-bottom:8px">Sherehe Yetu Events</div>Kinondoni, Dar es Salaam, Tanzania</div>
+      <div>Simu: <a href="tel:+255700000000">0700 000 000</a><br>Barua pepe: <a href="mailto:info@sherehe.example">info@sherehe.example</a><br>Instagram: <a href="#">@sherehe_yetu</a></div>
+      <div>Jumatatu hadi Jumamosi<br>8:00 asubuhi hadi 6:00 jioni</div>
+    </div>
+    <div class="copy">&copy; 2026 Sherehe Yetu Events. Website by <a href="https://www.instagram.com/beinghendry_.01" target="_blank" rel="noopener">beinghendry_.01</a> &middot; <a href="tel:+255750180184">+255750180184</a></div>
+  </div>
+</footer>
+
+<script>
+  // mobile menu
+  var mb=document.getElementById('menuBtn'),mn=document.getElementById('menu');
+  mb.addEventListener('click',function(){var o=mn.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+  mn.addEventListener('click',function(e){if(e.target.tagName==='A'){mn.classList.remove('open');mb.setAttribute('aria-expanded','false')}});
+
+  // ---- Language (Kiswahili / English) ----
+  var EN={"Menyu": "Menu", "Huduma": "Services", "Picha": "Gallery", "Vifurushi": "Packages", "Wateja wetu": "Clients", "Wasiliana": "Contact", "Siku yako kubwa, tunaipanga kwa moyo wote.": "Your big day, planned with all our heart.", "Harusi, send-off, kitchen party, birthday na sherehe za kampuni. Tunashughulikia ukumbi, chakula, mapambo, MC na muziki, wewe unafurahia siku yako.": "Weddings, send-offs, kitchen parties, birthdays and corporate events. We handle the venue, food, decor, MC and music while you enjoy your day.", "Panga sherehe yako": "Plan your event", "Ona kazi zetu": "See our work", "sherehe tulizosimamia": "events managed", "miaka ya uzoefu": "years of experience", "na mikoa jirani": "and nearby regions", "Sherehe tunazopanga": "Events we plan", "Kila sherehe ina mtindo wake. Tunakaa nawe, tunasikia unachotaka, kisha tunakipanga kulingana na bajeti yako.": "Every event has its own style. We sit with you, hear what you want, then plan it around your budget.", "Harusi": "Wedding", "Kuanzia kanisani au msikitini hadi ukumbini. Tunahakikisha ratiba inakwenda vizuri na wageni wanahudumiwa.": "From the church or mosque to the reception hall. We make sure the schedule runs smoothly and guests are well looked after.", "Mapambo ya ukumbi na meza ya bwana na bibi harusi": "Hall decor and the bride and groom's table", "Chakula na vinywaji kwa wageni": "Food and drinks for guests", "MC, DJ na vifaa vya sauti": "MC, DJ and sound equipment", "Usafiri wa maharusi na wapambe": "Transport for the couple and the bridal party", "Send-off": "Send-off", "Siku ya kumuaga binti yenu kwa heshima na furaha. Tunapamba kwa rangi mnazochagua na kuongoza programu nzima.": "A day to send your daughter off with respect and joy. We decorate in your chosen colors and run the whole program.", "Mapambo na rangi za familia": "Decor in your family colors", "Programu ya zawadi na hotuba": "Gift giving and speeches program", "Chakula cha ukoo na marafiki": "Food for relatives and friends", "Picha na video": "Photos and video", "Kitchen party na bridal shower": "Kitchen party and bridal shower", "Sherehe ya kumfundisha na kumzawadia bibi harusi mtarajiwa, yenye michezo, vyakula na vicheko.": "A celebration to advise and gift the bride-to-be, with games, food and laughter.", "Mapambo na meza ya zawadi": "Decor and gift table", "Michezo na burudani": "Games and entertainment", "Keki na vitafunwa": "Cake and snacks", "Birthday, graduation na sherehe za kampuni": "Birthdays, graduations and corporate events", "Sherehe ndogo au kubwa, za familia au za wafanyakazi. Tunapanga kila kitu ili usiwe na wasiwasi.": "Small or big, for family or for staff. We organise everything so you have nothing to worry about.", "Birthday za watoto na watu wazima": "Birthdays for kids and adults", "Graduation na party za kuhitimu": "Graduation and farewell parties", "Hafla za kampuni na mikutano": "Company functions and meetings", "Baadhi ya kazi zetu": "Some of our work", "Picha kutoka sherehe tulizosimamia hivi karibuni.": "Photos from events we recently managed.", "Tunafanyaje kazi": "How we work", "Hatua nne rahisi kutoka siku ya kwanza mnapozungumza hadi siku ya sherehe.": "Four simple steps from our first conversation to the day of the event.", "Tuongee": "Let's talk", "Tunakutana au kupiga simu kusikia mawazo yako, tarehe na bajeti.": "We meet or call to hear your ideas, date and budget.", "Tupange": "Let's plan", "Unapata mpango na gharama kamili kabla hujalipa chochote.": "You get a full plan and cost before you pay anything.", "Tuandae": "We prepare", "Tunafuatilia ukumbi, wapishi, mapambo na MC mpaka kila kitu kiwe tayari.": "We follow up the venue, caterers, decor and MC until everything is ready.", "Sherehe": "The event", "Timu yetu inakuwepo siku nzima kuhakikisha kila kitu kinakwenda sawa.": "Our team is there all day making sure everything goes well.", "Bei zinategemea idadi ya wageni na eneo. Hizi ni mwanzo tu, tutakupa makadirio kamili.": "Prices depend on guest numbers and location. These are starting points, we will give you a full quote.", "Msingi": "Basic", "Kuanzia TSh 1,500,000": "From TSh 1,500,000", "Mapambo ya msingi": "Basic decor", "MC na vifaa vya sauti": "MC and sound equipment", "Msimamizi mmoja wa sherehe": "One event coordinator", "Kamili": "Full", "Kuanzia TSh 4,500,000": "From TSh 4,500,000", "Mapambo kamili ya ukumbi": "Full hall decor", "Chakula na vinywaji": "Food and drinks", "MC, DJ na picha": "MC, DJ and photos", "Timu ya watu 6 siku ya sherehe": "Team of 6 on the day", "Kifahari": "Premium", "Kuanzia TSh 9,000,000": "From TSh 9,000,000", "Kila kitu cha Kamili": "Everything in Full", "Video na drone": "Video and drone", "Usafiri wa maharusi na wageni": "Transport for the couple and guests", "Keki maalum ya ghorofa": "Custom tiered cake", "Wateja wetu wanasemaje": "What our clients say", "Siku ya harusi sikuhangaika na chochote. Kila kitu kilikuwa kwa wakati na wageni walifurahi sana.": "On my wedding day I didn't worry about a thing. Everything was on time and the guests were so happy.", "Neema na Baraka, harusi Mikocheni": "Neema and Baraka, wedding in Mikocheni", "Walipamba send-off ya binti yangu kama tulivyotaka hasa. Tutawaita tena kwa harusi yake.": "They decorated my daughter's send-off exactly as we wanted. We will call them again for her wedding.", "Mama Sia, send-off Mbezi": "Mama Sia, send-off in Mbezi", "Tuambie kuhusu sherehe yako": "Tell us about your event", "Jaza fomu, tutakupigia ndani ya saa 24. Unaweza pia kutupigia au kutuandikia WhatsApp moja kwa moja.": "Fill in the form and we will call you within 24 hours. You can also call us or message us on WhatsApp directly.", "Jina lako": "Your name", "Namba ya simu": "Phone number", "Aina ya sherehe": "Type of event", "Tarehe unayotaka": "Preferred date", "Idadi ya wageni": "Number of guests", "Eneo la sherehe": "Event location", "Maelezo zaidi": "More details", "Kitchen party": "Kitchen party", "Birthday": "Birthday", "Graduation": "Graduation", "Sherehe ya kampuni": "Corporate event", "Nyingine": "Other", "Tuma ombi kupitia WhatsApp": "Send request via WhatsApp", "Simu:": "Phone:", "Barua pepe:": "Email:", "Jumatatu hadi Jumamosi": "Monday to Saturday", "8:00 asubuhi hadi 6:00 jioni": "8:00 am to 6:00 pm", "Bibi harusi na bwana harusi wakicheka siku ya harusi yao": "Bride and groom laughing on their wedding day", "Wanandoa wakiwa katika mapambo ya harusi": "Couple in wedding decor", "Binti akiwa amevaa vazi la send-off akizungukwa na familia": "Young woman in send-off attire surrounded by family", "Wanawake wakisherehekea kitchen party wakiwa wamevaa nguo za kupendeza": "Women celebrating a kitchen party in beautiful outfits", "Watu wakisherehekea birthday na wenzao ofisini": "People celebrating a birthday with colleagues", "Maharusi wakicheza dansi": "Newlyweds dancing", "Meza ya mapambo ya harusi": "Decorated wedding table", "Wapambe wakiwa wamevaa nguo zinazofanana": "Bridal party in matching outfits", "Wageni wakifurahia chakula": "Guests enjoying the meal", "Ukumbi uliopambwa tayari kwa sherehe": "Decorated hall ready for the event", "Mteja wa harusi": "Wedding client", "Mteja wa send-off": "Send-off client", "Timu ya Sherehe Yetu Events ikiwa kazini": "The Sherehe Yetu Events team at work", "mfano Kinondoni": "e.g. Kinondoni", "Sherehe Yetu Events | Harusi, Send-off, Kitchen Party Dar es Salaam": "Sherehe Yetu Events | Weddings, Send-offs, Kitchen Parties in Dar es Salaam", "Tunapanga na kusimamia harusi, send-off, kitchen party, birthday na sherehe za kampuni Dar es Salaam.": "We plan and manage weddings, send-offs, kitchen parties, birthdays and corporate events in Dar es Salaam.", "Host mkuu wa Sherehe Yetu Events": "Main host of Sherehe Yetu Events", "Kutana na host wetu mkuu": "Meet our main host", "Kila sherehe tunayopanga inaongozwa na yeye binafsi. Anajua ratiba, wageni na kila undani, ili wewe usiwe na wasiwasi siku yako kubwa.": "Every event we plan is led by her personally. She knows the schedule, the guests and every detail, so you have nothing to worry about on your big day.", "Host mkuu na Mkurugenzi wa Sherehe": "Main host and Event Director", "Ongea naye": "Talk to her"};
+  var LANG='sw';
+  function setLang(l){
+    LANG=l;
+    var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:function(n){var t=n.parentNode.tagName;return(t==='SCRIPT'||t==='STYLE')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT}});
+    var n;while(n=w.nextNode()){
+      if(n.__sw===undefined)n.__sw=n.nodeValue;
+      var k=n.__sw.trim();
+      if(k&&EN[k])n.nodeValue=(l==='en')?n.__sw.replace(k,EN[k]):n.__sw;
+    }
+    document.querySelectorAll('[alt],[placeholder]').forEach(function(el){
+      ['alt','placeholder'].forEach(function(a){
+        if(!el.hasAttribute(a))return;
+        var key='_sw_'+a;
+        if(el[key]===undefined)el[key]=el.getAttribute(a);
+        el.setAttribute(a,(l==='en'&&EN[el[key]])?EN[el[key]]:el[key]);
+      });
+    });
+    if(document.__t===undefined){document.__t=document.title;var md=document.querySelector('meta[name=description]');document.__d=md.content}
+    document.title=(l==='en'&&EN[document.__t])?EN[document.__t]:document.__t;
+    document.querySelector('meta[name=description]').content=(l==='en'&&EN[document.__d])?EN[document.__d]:document.__d;
+    document.documentElement.lang=l;
+    document.getElementById('langBtn').textContent=(l==='en')?'SW':'EN';
+    try{localStorage.setItem('lang',l)}catch(e){}
+  }
+  document.getElementById('langBtn').addEventListener('click',function(){setLang(LANG==='sw'?'en':'sw')});
+  try{if(localStorage.getItem('lang')==='en')setLang('en')}catch(e){}
+
+  // booking form -> WhatsApp (badilisha namba hapa / change the number here)
+  var WA='255750180184';
+  document.getElementById('bookForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var f=e.target,msg=document.getElementById('msg'),en=LANG==='en';
+    if(!f.jina.value.trim()||!f.simu.value.trim()){msg.textContent=en?'Please fill in your name and phone number.':'Tafadhali jaza jina na namba ya simu.';return}
+    var L=en?['Hello, I would like to plan an event.','Name','Phone','Event','Date','Guests','Location','Details']:['Habari, naomba kupanga sherehe.','Jina','Simu','Sherehe','Tarehe','Wageni','Eneo','Maelezo'];
+    var v=function(x){return encodeURIComponent(x||'-')};
+    var t=encodeURIComponent(L[0])+'%0A'+L[1]+': '+v(f.jina.value)+'%0A'+L[2]+': '+v(f.simu.value)+'%0A'+L[3]+': '+v(f.aina.value)+'%0A'+L[4]+': '+v(f.tarehe.value)+'%0A'+L[5]+': '+v(f.wageni.value)+'%0A'+L[6]+': '+v(f.eneo.value)+'%0A'+L[7]+': '+v(f.maelezo.value);
+    msg.textContent=en?'Opening WhatsApp...':'Inafungua WhatsApp...';
+    window.open('https://wa.me/'+WA+'?text='+t,'_blank');
+  });
+</script>
+</body>
+</html>
